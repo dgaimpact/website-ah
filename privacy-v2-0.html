@@ -112,6 +112,23 @@
   }
   .pdf-download:hover { border-color: var(--violet); color: var(--violet-dark); }
 
+  .print-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    margin-top: 1.25rem;
+    margin-left: 0.75rem;
+    padding: 10px 16px;
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--gray-700);
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .print-btn:hover { border-color: var(--violet); color: var(--violet-dark); }
+
   article h2 { font-size: 1.3rem; font-weight: 700; color: var(--navy); margin: 2.25rem 0 0.75rem; }
   article h3 { font-size: 1.05rem; font-weight: 700; color: var(--gray-800); margin: 1.5rem 0 0.5rem; }
   article p { color: var(--gray-700); line-height: 1.7; margin-bottom: 1rem; font-size: 0.98rem; }
@@ -144,6 +161,13 @@
   .footer-legal { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 4px; }
   .footer-legal a { font-size: 0.7rem; color: var(--gray-500); text-decoration: none; transition: color 0.2s; }
   .footer-legal a:hover { color: var(--gray-400); }
+
+  @media print {
+    nav, footer, .print-btn, .pdf-download, .archived-notice { display: none !important; }
+    main { max-width: 100%; padding: 0; }
+    body { color: #000; }
+    article a { color: #000; text-decoration: underline; }
+  }
 </style>
 </head>
 <body>
@@ -170,6 +194,7 @@
     <h1>DGA Impact™ Privacy Policy</h1>
     <div class="doc-version">Version 2.0 — Effective April 2026 (Archived)</div>
     <a class="pdf-download" href="https://vvskswbyviypujwbpmor.supabase.co/storage/v1/object/public/legal-documents/dga-impact-privacy-policy-v2.pdf" target="_blank" rel="noopener noreferrer">📄 Download PDF version</a>
+    <button class="print-btn" onclick="window.print()">🖨️ Print / Save as PDF</button>
   </div>
 
   <article>
