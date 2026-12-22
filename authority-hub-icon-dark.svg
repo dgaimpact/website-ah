@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Authority Hub">
+<line x1="500.0" y1="276.8" x2="500.0" y2="116.9" stroke="#FFFFFF" stroke-width="75.2"/>
+<circle cx="500.0" cy="116.9" r="87.0" fill="#FFFFFF"/>
+<line x1="693.3" y1="388.4" x2="831.7" y2="308.5" stroke="#4A9FD8" stroke-width="75.2"/>
+<circle cx="831.7" cy="308.5" r="87.0" fill="#4A9FD8"/>
+<line x1="693.3" y1="611.6" x2="831.7" y2="691.5" stroke="#FFFFFF" stroke-width="75.2"/>
+<circle cx="831.7" cy="691.5" r="87.0" fill="#FFFFFF"/>
+<line x1="500.0" y1="723.2" x2="500.0" y2="883.0" stroke="#4A9FD8" stroke-width="75.2"/>
+<circle cx="500.0" cy="883.0" r="87.0" fill="#4A9FD8"/>
+<line x1="306.7" y1="611.6" x2="168.3" y2="691.5" stroke="#FFFFFF" stroke-width="75.2"/>
+<circle cx="168.3" cy="691.5" r="87.0" fill="#FFFFFF"/>
+<line x1="306.7" y1="388.4" x2="168.3" y2="308.5" stroke="#4A9FD8" stroke-width="75.2"/>
+<circle cx="168.3" cy="308.5" r="87.0" fill="#4A9FD8"/>
+<circle cx="500.0" cy="500.0" r="197.4" fill="#A4D65E"/>
+<clipPath id="c"><circle cx="500" cy="500" r="197.4"/></clipPath>
+<g clip-path="url(#c)" fill="#FFFFFF"><circle cx="500" cy="428.9" r="67.1"/><ellipse cx="500" cy="631.3" rx="161.9" ry="95.7"/></g>
+</svg>
